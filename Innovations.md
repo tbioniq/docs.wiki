@@ -39,5 +39,6 @@ Before you start to generate great Markdown files, there are a few things that y
 
 ![](https://github.com/tbioniq/docs/blob/main/hnd_tools_api_script.jpg)
 
-3. 
+3. In the **Script authoring and execution** screen click on **Load script**
 
+4. 
