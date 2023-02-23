@@ -47,4 +47,12 @@ Before you start to generate great Markdown files, there are a few things that y
 
 ![](https://github.com/tbioniq/docs/blob/main/script_window_2.jpg)
 
-5. 
+5. After the script is successfully loaded, click on **Run script**:
+
+![](https://github.com/tbioniq/docs/blob/main/script_window_3.jpg)
+
+6. In case the build succeeds without any messages, click on **Close**:
+
+![](https://github.com/tbioniq/docs/blob/main/script_window_4.jpg)
+
+7. 
