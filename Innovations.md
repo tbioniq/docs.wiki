@@ -71,3 +71,20 @@ Your Markdown file is very well formatted and has a new fresh look:
 
 ![](https://github.com/tbioniq/docs/blob/main/themovie_2.jpg)
 
+In comparison with the traditional HelpNDoc export:
+
+1) There is no single Markdown file but several are created, one for each topic:
+
+![](https://github.com/tbioniq/docs/blob/main/hndexport.jpg)
+
+2) The "look and feel" in MkDocs is very different and less impressive. 
+The topics are arranged in alphabetical order instead of their inital sequence:
+
+![](https://github.com/tbioniq/docs/blob/main/mkdocs_hnd_markdown.jpg)
+
+
+## Conclusion ##
+
+This innovative approach allows you to generate your own MarkDown files from HelpNDoc and, using just a bit of programming, to create great looking documentation.
+
+
