@@ -55,4 +55,11 @@ Before you start to generate great Markdown files, there are a few things that y
 
 ![](https://github.com/tbioniq/docs/blob/main/script_window_4.jpg)
 
-7. 
+7. Copy the newly generated Markdown file and the movie picture in your MkDocs documents folder:
+
+![](https://github.com/tbioniq/docs/blob/main/mkdocs_markdown.jpg)
+
+8. Reload your MkDocs page to display your Markdown file.
+
+
+
