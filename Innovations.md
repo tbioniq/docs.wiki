@@ -78,7 +78,7 @@ In comparison with the traditional HelpNDoc export:
 ![](https://github.com/tbioniq/docs/blob/main/hndexport.jpg)
 
 2) The "look and feel" in MkDocs is very different and less impressive. 
-The topics are arranged in alphabetical order instead of their inital sequence:
+The topics are arranged in the Header part in alphabetical order instead of their inital sequence:
 
 ![](https://github.com/tbioniq/docs/blob/main/mkdocs_hnd_markdown.jpg)
 
