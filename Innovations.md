@@ -20,5 +20,6 @@ Before you start to generate great Markdown files, there are a few things that y
 
 ![](https://github.com/tbioniq/docs/blob/main/hnd_test_file_structure.jpg)
 
-4. 
+4. **[The Object Pascal script](https://github.com/tbioniq/docs/blob/main/HND_to_MD_Converting_Script.pas)** to generate the Markdown file
+5. ****
 
