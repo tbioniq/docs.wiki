@@ -22,7 +22,7 @@ Before you begin, there are a few things that you need:
 
 ![](https://github.com/tbioniq/docs/blob/main/hnd_test_file_structure.jpg)
 
-4. **[The Object Pascal script](https://github.com/tbioniq/docs/blob/main/HND_to_MD_Converting_Script.pas)** to generate your Markdown file
+4. **[An Object Pascal script](https://github.com/tbioniq/docs/blob/main/HND_to_MD_Converting_Script.pas)** to generate your Markdown file
 5. **[A picture from the movie:](https://github.com/tbioniq/docs/blob/main/sharper2.jpg)**
 
 ![](https://github.com/tbioniq/docs/blob/main/sharper.jpg)
