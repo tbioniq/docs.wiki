@@ -59,7 +59,7 @@ Before you begin, there are a few things that you need:
 
 ![](https://github.com/tbioniq/docs/blob/main/mkdocs_markdown.jpg)
 
-8. Reload the MkDocs page to display your Markdown file.
+8. Reload the MkDocs page to display the Markdown file.
 
 
 ## Result ##
