@@ -2,9 +2,7 @@
 ## From HelpNDoc basic Markdown files to nice looking MkDocs documentation - an innovative idea ##
 
 ### Abstract ###
-
 ***
-
 
 **HelpNDoc** is a modern help authoring tool. It can automatically generate **Microsoft CHM** help files, **standard HTML** documentation pages, complete **Word** or **PDF** documents, cross-platform **Qt Help**, **Markdown** documents or whole **eBooks** without any extra work.
 
@@ -14,6 +12,7 @@ The innovative idea that we will focus on in this user guide is to create the ne
 
 
 ### Prerequisites ###
+***
 
 Before you start to generate great Markdown files, there are a few things that you need:
 
@@ -30,6 +29,7 @@ Before you start to generate great Markdown files, there are a few things that y
 
 
 ### Steps to follow ###
+***
 
 1. Open the test .hnd file in HelpNDoc and go to the **Tools** menu:
 
