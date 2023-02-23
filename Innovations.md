@@ -43,4 +43,8 @@ Before you start to generate great Markdown files, there are a few things that y
 
 ![](https://github.com/tbioniq/docs/blob/main/script_window_1.jpg)
 
-4. 
+4. Select the script file and clik on **Open**:
+
+![](https://github.com/tbioniq/docs/blob/main/script_window_2.jpg)
+
+5. 
