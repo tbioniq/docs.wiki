@@ -1,7 +1,7 @@
 
 ## From HelpNDoc basic Markdown files to nice looking MkDocs documentation - an innovative idea ##
 
-### Abstract ###
+## Abstract ##
 ***
 
 **HelpNDoc** is a modern help authoring tool. It can automatically generate **Microsoft CHM** help files, **standard HTML** documentation pages, complete **Word** or **PDF** documents, cross-platform **Qt Help**, **Markdown** documents or whole **eBooks** without any extra work.
@@ -11,7 +11,7 @@ And although the output Word, HTML and PDF documents are well presented and form
 The innovative idea that we will focus on in this user guide is to create the needed MarkDown files not from the traditional HelpNDoc export option, but to generate them using a script written in Object Pascal (the only programming language that is allowed in the HelpNDoc sripting system).
 
 
-### Prerequisites ###
+## Prerequisites ##
 ***
 
 Before you begin, there are a few things that you need:
@@ -28,7 +28,7 @@ Before you begin, there are a few things that you need:
 ![](https://github.com/tbioniq/docs/blob/main/sharper.jpg)
 
 
-### Steps to follow ###
+## Steps to follow ##
 ***
 
 1. Open the test .hnd file in HelpNDoc and go to the **Tools** menu:
@@ -62,7 +62,7 @@ Before you begin, there are a few things that you need:
 8. Reload the MkDocs page to display your Markdown file.
 
 
-### Result ###
+## Result ##
 ***
 
 Your Markdown file is very well formatted and has a new fresh look:
