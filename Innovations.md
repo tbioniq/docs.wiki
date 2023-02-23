@@ -25,3 +25,14 @@ Before you start to generate great Markdown files, there are a few things that y
 
 ![](https://github.com/tbioniq/docs/blob/main/sharper.jpg)
 
+
+### Steps to follow ###
+
+1. Open the test .hnd file in HelpNDoc and go to the **Tools** menu:
+
+
+
+2. 
+
+
+
