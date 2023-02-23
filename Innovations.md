@@ -59,7 +59,15 @@ Before you start to generate great Markdown files, there are a few things that y
 
 ![](https://github.com/tbioniq/docs/blob/main/mkdocs_markdown.jpg)
 
-8. Reload your MkDocs page to display your Markdown file.
+8. Reload the MkDocs page to display your Markdown file.
 
 
+### Result ###
+***
+
+Your Markdown file is very well formatted and has a new fresh look:
+
+![](https://github.com/tbioniq/docs/blob/main/themovie_1.jpg)
+
+![](https://github.com/tbioniq/docs/blob/main/themovie_2.jpg)
 
