@@ -18,7 +18,7 @@ Before you begin, there are a few things that you need:
 
 1. **[HelpNDoc version 8.0.0](https://www.helpndoc.com/)** and above 
 2. **[MkDocs Static Site Generator](https://www.mkdocs.org/) version 1.4** and above using **[Theme Material](https://squidfunk.github.io/mkdocs-material/)** and **[Admonitions](https://squidfunk.github.io/mkdocs-material/reference/admonitions/)** added
-3. **[A test HND file](https://github.com/tbioniq/docs/blob/main/Sharper.hnd)** with a structure similar to the following:
+3. **[A test HelpNDoc file](https://github.com/tbioniq/docs/blob/main/Sharper.hnd)** with a structure similar to the following:
 
 ![](https://github.com/tbioniq/docs/blob/main/hnd_test_file_structure.jpg)
 
