@@ -14,7 +14,7 @@ The innovative idea that we will focus on in this user guide is to create the ne
 ### Prerequisites ###
 ***
 
-Before you start to generate great Markdown files, there are a few things that you need:
+Before you begin, there are a few things that you need:
 
 1. **[HelpNDoc version 8.0.0](https://www.helpndoc.com/)** and above 
 2. **[MkDocs Static Site Generator](https://www.mkdocs.org/) version 1.4** and above using **[Theme Material](https://squidfunk.github.io/mkdocs-material/)** and **[Admonitions](https://squidfunk.github.io/mkdocs-material/reference/admonitions/)** added
