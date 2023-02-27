@@ -31,7 +31,7 @@ Before you begin, there are a few things that you need:
 ## Steps to follow ##
 
 
-1. Open the test .hnd file in HelpNDoc and go to the **Tools** menu:
+### 1. Open the test .hnd file in HelpNDoc and go to the **Tools** menu: ###
 
 ![](https://github.com/tbioniq/docs/blob/main/hnd_tools.jpg)
 
