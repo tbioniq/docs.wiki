@@ -35,31 +35,31 @@ Before you begin, there are a few things that you need:
 
 ![](https://github.com/tbioniq/docs/blob/main/hnd_tools.jpg)
 
-2. Click on the script API icon:
+### 2. Click on the script API icon: ###
 
 ![](https://github.com/tbioniq/docs/blob/main/hnd_tools_api_script.jpg)
 
-3. In the **Script authoring and execution** screen click on **Load script**:
+### 3. In the **Script authoring and execution** screen click on **Load script**: ###
 
 ![](https://github.com/tbioniq/docs/blob/main/script_window_1.jpg)
 
-4. Select the script file and clik on **Open**:
+### 4. Select the script file and clik on **Open**: ###
 
 ![](https://github.com/tbioniq/docs/blob/main/script_window_2.jpg)
 
-5. After the script is successfully loaded, click on **Run script**:
+### 5. After the script is successfully loaded, click on **Run script**: ###
 
 ![](https://github.com/tbioniq/docs/blob/main/script_window_3.jpg)
 
-6. In case the build succeeds without any messages, click on **Close**:
+### 6. In case the build succeeds without any messages, click on **Close**: ###
 
 ![](https://github.com/tbioniq/docs/blob/main/script_window_4.jpg)
 
-7. Copy the newly generated Markdown file and the movie picture in your MkDocs documents folder:
+### 7. Copy the newly generated Markdown file and the movie picture in your MkDocs documents folder: ###
 
 ![](https://github.com/tbioniq/docs/blob/main/mkdocs_markdown.jpg)
 
-8. Reload the MkDocs page to display the new Markdown file.
+### 8. Reload the MkDocs page to display the new Markdown file. ###
 
 
 ## Result ##
@@ -71,7 +71,7 @@ Your Markdown file is very well formatted and has a new fresh look:
 
 ![](https://github.com/tbioniq/docs/blob/main/themovie_2.jpg)
 
-In comparison with the traditional HelpNDoc export:
+### In comparison with the traditional HelpNDoc export: ###
 
 1) There is no single Markdown file but several are created, one for each topic:
 
