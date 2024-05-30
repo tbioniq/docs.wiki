@@ -43,7 +43,7 @@ Before you begin, there are a few things that you need:
 
 ![](https://github.com/tbioniq/docs/blob/main/script_window_1.jpg)
 
-### 4. Select the script file and clik on **Open**: ###
+### 4. Select the script file and click on **Open**: ###
 
 ![](https://github.com/tbioniq/docs/blob/main/script_window_2.jpg)
 
